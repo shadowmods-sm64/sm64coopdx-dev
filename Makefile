@@ -17,10 +17,10 @@ C_DEFINES :=
 # 'make clean' may be required first.
 
 # Build debug version
-DEBUG ?= 0
+DEBUG ?= 1
 
 # Enable development/testing flags
-DEVELOPMENT ?= 0
+DEVELOPMENT ?= 1
 
 # Enable this if you want to use some very unsafe and potentially harmful code from the Lua standard libs
 # that is normally disabled to prevent catastrophic accidents.
@@ -44,7 +44,7 @@ TARGET_ARCH ?= native
 TARGET_BITS ?= 0
 
 # Disable texture fixes by default (helps with them purists)
-TEXTURE_FIX ?= 0
+TEXTURE_FIX ?= 1
 # Enable level texture enhancements by default (Castle Grounds and Castle Courtyard recolorable texture hills)
 ENHANCE_LEVEL_TEXTURES ?= 1
 # Enable Discord Game SDK (used for Discord invites)
